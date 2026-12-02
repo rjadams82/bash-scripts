@@ -3,7 +3,7 @@ collection of bash scripts and tools
 
 ## new host setup
 standard config
-`apt install -y nano && apt install -y snmpd && apt install -y bash-autocomplete`
+`apt install -y nano && apt install -y snmpd && apt install -y bash-completion`
 
 ## lazydocker
 install lazy docker with one line
@@ -12,4 +12,5 @@ install lazy docker with one line
 
 ## bash autocomplete
 ??
-`sudo apt install bash-autocomplete`
+`sudo apt install bash-completion`
+
