@@ -14,8 +14,8 @@ NC='\033[0m' # No Color
 echo -e "${GREEN}=== XRDP Setup Script ===${NC}"
 
 # Prompt for RDP port with a default of 3390
-read -p "Enter desired RDP port [default: 3390]: " RDP_PORT
-RDP_PORT=\${RDP_PORT:-3390}
+read -p "Enter desired RDP port [default: 3389]: " RDP_PORT
+RDP_PORT=\${RDP_PORT:-3389}
 echo -e "Using RDP Port: ${YELLOW}\$RDP_PORT${NC}"
 
 # Prompt for desktop environment choice
@@ -27,7 +27,7 @@ DE_CHOICE=\${DE_CHOICE:-1}
 
 # 1. Update system
 echo -e "${GREEN}[1/7] Updating package lists and upgrading system...${NC}"
-sudo apt update && sudo apt -y upgrade
+sudo apt update -y && sudo apt upgrade -y
 
 # 2. Install Desktop Environment
 if [ "\$DE_CHOICE" -eq 2 ]; then
